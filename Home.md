@@ -3,10 +3,11 @@ Welcome to the fit_friend wiki!
 
 Do you need a friend who can give you advice on both exercise and delicious things? Your Fit friend is here for you :) 
 
-<img width="1627" height="1096" alt="Screenshot 2026-02-13 at 18 18 01" src="https://github.com/user-attachments/assets/fb3ac722-0757-48d4-8ca1-51dd00a60e04" />
+What equipment do you have and which muscles do you want to work on?
+<img width="820" height="500" alt="Screenshot 2026-02-13 at 18 18 01" src="https://github.com/user-attachments/assets/fb3ac722-0757-48d4-8ca1-51dd00a60e04" />
 
- And ...
-<img width="1726" height="1198" alt="Screenshot 2026-02-13 at 18 16 32" src="https://github.com/user-attachments/assets/73c85dfb-840a-4247-b648-557daaa128b0" />
+Now you're craving something delicious but healthy at the same time!
+<img width="820" height="500" alt="Screenshot 2026-02-13 at 18 16 32" src="https://github.com/user-attachments/assets/73c85dfb-840a-4247-b648-557daaa128b0" />
 
 ### 1. System Design: Context Segregation
 A common issue in LLM apps is "context pollution"—where the model gets confused between different tasks. 
